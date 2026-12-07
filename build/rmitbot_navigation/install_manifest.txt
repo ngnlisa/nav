@@ -1,0 +1,20 @@
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/launch/twistmux.launch.py
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/launch/nav.launch.py
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/config/twistmux.yaml
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/config/nav2_params copy.yaml
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/config/nav2_params.yaml
+/home/sok/nav/install/rmitbot_navigation/share/ament_index/resource_index/package_run_dependencies/rmitbot_navigation
+/home/sok/nav/install/rmitbot_navigation/share/ament_index/resource_index/parent_prefix_path/rmitbot_navigation
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/environment/ament_prefix_path.sh
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/environment/ament_prefix_path.dsv
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/environment/path.sh
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/environment/path.dsv
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/local_setup.bash
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/local_setup.sh
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/local_setup.zsh
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/local_setup.dsv
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.dsv
+/home/sok/nav/install/rmitbot_navigation/share/ament_index/resource_index/packages/rmitbot_navigation
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/cmake/rmitbot_navigationConfig.cmake
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/cmake/rmitbot_navigationConfig-version.cmake
+/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.xml

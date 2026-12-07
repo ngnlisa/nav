@@ -1,0 +1,44 @@
+[0.012s] Invoking command in '/home/sok/nav/build/rmitbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_controller -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_controller
+[0.055s] -- The C compiler identification is GNU 13.3.0
+[0.093s] -- The CXX compiler identification is GNU 13.3.0
+[0.103s] -- Detecting C compiler ABI info
+[0.152s] -- Detecting C compiler ABI info - done
+[0.156s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.156s] -- Detecting C compile features
+[0.157s] -- Detecting C compile features - done
+[0.162s] -- Detecting CXX compiler ABI info
+[0.221s] -- Detecting CXX compiler ABI info - done
+[0.226s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.226s] -- Detecting CXX compile features
+[0.226s] -- Detecting CXX compile features - done
+[0.228s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.325s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.487s] -- Configuring done (0.5s)
+[0.488s] -- Generating done (0.0s)
+[0.489s] -- Build files have been written to: /home/sok/nav/build/rmitbot_controller
+[0.503s] Invoked command in '/home/sok/nav/build/rmitbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_controller -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_controller
+[0.504s] Invoking command in '/home/sok/nav/build/rmitbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_controller -- -j32 -l32
+[0.527s] Invoked command in '/home/sok/nav/build/rmitbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_controller -- -j32 -l32
+[0.527s] Invoking command in '/home/sok/nav/build/rmitbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_controller
+[0.531s] -- Install configuration: ""
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/launch
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/launch/controller.launch.py
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/launch/teleopkeyboard.launch.py
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/config
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/config/rmitbot_controller.yaml
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/ament_index/resource_index/package_run_dependencies/rmitbot_controller
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/ament_index/resource_index/parent_prefix_path/rmitbot_controller
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/environment/ament_prefix_path.sh
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/environment/ament_prefix_path.dsv
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/environment/path.sh
+[0.531s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/environment/path.dsv
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/local_setup.bash
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/local_setup.sh
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/local_setup.zsh
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/local_setup.dsv
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.dsv
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/ament_index/resource_index/packages/rmitbot_controller
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/cmake/rmitbot_controllerConfig.cmake
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/cmake/rmitbot_controllerConfig-version.cmake
+[0.532s] -- Installing: /home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.xml
+[0.532s] Invoked command in '/home/sok/nav/build/rmitbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_controller

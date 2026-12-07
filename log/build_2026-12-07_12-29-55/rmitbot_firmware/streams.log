@@ -1,0 +1,81 @@
+[0.010s] Invoking command in '/home/sok/nav/build/rmitbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_firmware -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_firmware
+[0.049s] -- The C compiler identification is GNU 13.3.0
+[0.087s] -- The CXX compiler identification is GNU 13.3.0
+[0.097s] -- Detecting C compiler ABI info
+[0.153s] -- Detecting C compiler ABI info - done
+[0.161s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.161s] -- Detecting C compile features
+[0.161s] -- Detecting C compile features - done
+[0.167s] -- Detecting CXX compiler ABI info
+[0.231s] -- Detecting CXX compiler ABI info - done
+[0.236s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.237s] -- Detecting CXX compile features
+[0.237s] -- Detecting CXX compile features - done
+[0.239s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.333s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.410s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.436s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.444s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.453s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.464s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.513s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.516s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.580s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.596s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.612s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.667s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.675s] -- Found hardware_interface: 4.50.0 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[0.800s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0")  
+[0.970s] -- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+[0.970s] -- Checking for module 'libserial'
+[0.979s] --   Found libserial, version 1.0.0
+[1.117s] -- Configuring done (1.1s)
+[1.130s] -- Generating done (0.0s)
+[1.133s] -- Build files have been written to: /home/sok/nav/build/rmitbot_firmware
+[1.139s] Invoked command in '/home/sok/nav/build/rmitbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_firmware -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_firmware
+[1.139s] Invoking command in '/home/sok/nav/build/rmitbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_firmware -- -j32 -l32
+[1.207s] [ 50%] [32mBuilding CXX object CMakeFiles/rmitbot_firmware.dir/src/rmitbot_interface.cpp.o[0m
+[2.365s] [01m[K/home/sok/nav/src/rmitbot_firmware/src/rmitbot_interface.cpp:[m[K In member function ‘[01m[Kvirtual rmitbot_firmware::CallbackReturn rmitbot_firmware::RmitbotInterface::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’:
+[2.365s] [01m[K/home/sok/nav/src/rmitbot_firmware/src/rmitbot_interface.cpp:21:71:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn hardware_interface::HardwareComponentInterface::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’ is deprecated: Use on_init(const HardwareComponentInterfaceParams & params) instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[2.365s]    21 | Return result = [01;35m[Khardware_interface::SystemInterface::on_init(hardware_info)[m[K;
+[2.365s]       |                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[2.365s] 
+[2.365s] In file included from [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/system_interface.hpp:18[m[K,
+[2.365s]                  from [01m[K/home/sok/nav/src/rmitbot_firmware/include/rmitbot_firmware/rmitbot_interface.hpp:7[m[K,
+[2.365s]                  from [01m[K/home/sok/nav/src/rmitbot_firmware/src/rmitbot_interface.cpp:1[m[K:
+[2.365s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/hardware_component_interface.hpp:144:26:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.365s]   144 |   virtual CallbackReturn [01;36m[Kon_init[m[K(const HardwareInfo & hardware_info);
+[2.365s]       |                          [01;36m[K^~~~~~~[m[K
+[3.143s] [100%] [32m[1mLinking CXX shared library librmitbot_firmware.so[0m
+[3.251s] [100%] Built target rmitbot_firmware
+[3.259s] Invoked command in '/home/sok/nav/build/rmitbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_firmware -- -j32 -l32
+[3.259s] Invoking command in '/home/sok/nav/build/rmitbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_firmware
+[3.264s] -- Install configuration: ""
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/rmitbot_interface.xml
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/lib/librmitbot_firmware.so
+[3.264s] -- Set non-toolchain portion of runtime path of "/home/sok/nav/install/rmitbot_firmware/lib/librmitbot_firmware.so" to ""
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/include
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/include/rmitbot_firmware
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/include/rmitbot_firmware/rmitbot_interface.hpp
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/environment/library_path.sh
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/environment/library_path.dsv
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/ament_index/resource_index/package_run_dependencies/rmitbot_firmware
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/ament_index/resource_index/parent_prefix_path/rmitbot_firmware
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/environment/ament_prefix_path.sh
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/environment/ament_prefix_path.dsv
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/environment/path.sh
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/environment/path.dsv
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/local_setup.bash
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/local_setup.sh
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/local_setup.zsh
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/local_setup.dsv
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.dsv
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/ament_index/resource_index/packages/rmitbot_firmware
+[3.264s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/rmitbot_firmware
+[3.265s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.265s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/cmake/ament_cmake_export_libraries-extras.cmake
+[3.265s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.265s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/cmake/rmitbot_firmwareConfig.cmake
+[3.265s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/cmake/rmitbot_firmwareConfig-version.cmake
+[3.265s] -- Installing: /home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.xml
+[3.265s] Invoked command in '/home/sok/nav/build/rmitbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_firmware
