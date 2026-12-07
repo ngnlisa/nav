@@ -196,7 +196,7 @@
     <visual>
       <origin
         xyz="0 0 0"
-        rpy="1.5708 0 0" />
+        rpy="1.5708 1.5708 0" />
       <geometry>
         <mesh
           filename="package://rmitbot_description/meshes/laser_link.dae" />
@@ -317,7 +317,7 @@
       link="laser_link" />
     <origin
       xyz="0 0.097 0.1605"
-      rpy="-1.5708 0 0" />
+      rpy="-1.5708 -1.5708 0" />
   </joint>
   <joint
     name="imu_joint"
