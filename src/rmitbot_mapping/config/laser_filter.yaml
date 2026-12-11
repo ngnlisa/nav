@@ -4,11 +4,11 @@ scan_to_scan_filter_chain:
       name: right_pillar_filter
       type: laser_filters/LaserScanAngularBoundsFilterInPlace
       params:
-        lower_angle: -2.95
+        lower_angle: -2.70
         upper_angle: -2.20
     filter2:
       name: left_pillar_filter
       type: laser_filters/LaserScanAngularBoundsFilterInPlace
       params:
         lower_angle: 2.20
-        upper_angle: 2.95
+        upper_angle: 2.70
