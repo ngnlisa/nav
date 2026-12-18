@@ -9,29 +9,26 @@ Motor::Motor(byte MOTA, byte MOTB, int PWMA, int PWMB)
     _PWMB = PWMB;
 }
 
-void Motor::begin()
+bool Motor::begin()
 {
     // Configure the motor pins as output
     pinMode(_MOTA, OUTPUT);
     pinMode(_MOTB, OUTPUT);
-    // Set up the PWM channels for the motors
-    ledcSetup(_PWMA, _PWM_FREQ, _PWM_RES);
-    ledcSetup(_PWMB, _PWM_FREQ, _PWM_RES);
-    // Attach the PWM channels to the motor pins
-    ledcAttachPin(_MOTA, _PWMA);
-    ledcAttachPin(_MOTB, _PWMB);
+    const bool attachedA = ledcAttachChannel(_MOTA, _PWM_FREQ, _PWM_RES, _PWMA);
+    const bool attachedB = ledcAttachChannel(_MOTB, _PWM_FREQ, _PWM_RES, _PWMB);
+    return attachedA && attachedB;
 }
 
 void Motor::send_pwm(double motor_cmd)
 {
     if (motor_cmd < 0)
     {
-        ledcWrite(_PWMA, 1);
-        ledcWrite(_PWMB, abs(motor_cmd));
+        ledcWriteChannel(_PWMA, 0);
+        ledcWriteChannel(_PWMB, -motor_cmd);
     }
     else
     {
-        ledcWrite(_PWMB, 1);
-        ledcWrite(_PWMA, abs(motor_cmd));
+        ledcWriteChannel(_PWMB, 0);
+        ledcWriteChannel(_PWMA, motor_cmd);
     }
 }

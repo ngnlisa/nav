@@ -1,26 +1,30 @@
+#pragma once
+
 // ==============================================
 // Pin definitions for the encoders
 // ==============================================
-#define ENC1_A 36 // Pin used on ESP32 for the ENC1_A
-#define ENC1_B 39 // Pin used on ESP32 for the ENC1_B
-#define ENC2_A 35 // Pin used on ESP32 for the ENC2_A
-#define ENC2_B 32 // Pin used on ESP32 for the ENC2_B
-#define ENC3_A 14 // Pin used on ESP32 for the ENC3_A
-#define ENC3_B 13 // Pin used on ESP32 for the ENC3_B
-#define ENC4_A 16 // Pin used on ESP32 for the ENC4_A
-#define ENC4_B  4 // Pin used on ESP32 for the ENC4_B
+// Wheel order for commands and telemetry: FL, FR, BL, BR.
+#define ENC1_A 14
+#define ENC1_B  4
+#define ENC2_A 32
+#define ENC2_B 33
+#define ENC3_A 36
+#define ENC3_B 39
+#define ENC4_A 34
+#define ENC4_B 35
 
 // ==============================================
 // Pin definitions for the motors
 // ==============================================
-#define MOT1_A 25 // Pin used on ESP32 for the MOT1_A
-#define MOT1_B 33 // Pin used on ESP32 for the MOT1_B
-#define MOT2_A 19 // Pin used on ESP32 for the MOT2_A
-#define MOT2_B 21 // Pin used on ESP32 for the MOT2_B
-#define MOT3_A 27 // Pin used on ESP32 for the MOT3_A
-#define MOT3_B 26 // Pin used on ESP32 for the MOT3_B
-#define MOT4_A 18 // Pin used on ESP32 for the MOT4_A
-#define MOT4_B 17 // Pin used on ESP32 for the MOT4_B
+#define MOT1_A 23
+#define MOT1_B 27
+#define MOT2_A 25
+#define MOT2_B 26
+#define MOT3_A 19
+#define MOT3_B 18
+#define MOT4_A 17
+#define MOT4_B 16
+constexpr int MOTOR_EN = 13; // Active-high enable shared by all four drivers.
 
 // ==============================================
 // PWM Channel definitions for the motors
@@ -37,8 +41,8 @@
 // ==============================================
 // IMU Pin definitions
 // ==============================================
-// #define I2C_SDA 23 // Pin used on ESP32 for I2C SDA
-// #define I2C_SCL 22 // Pin used on ESP32 for I2C SCL
+constexpr int IMU_SDA = 21;
+constexpr int IMU_SCL = 22;
 
 // ==============================================
 // Variables
@@ -52,9 +56,3 @@ volatile long EncoderTick1;    // Encoder tick count for encoder 1
 volatile long EncoderTick2;    // Encoder tick count for encoder 2
 volatile long EncoderTick3;    // Encoder tick count for encoder 3
 volatile long EncoderTick4;    // Encoder tick count for encoder 4
-double quat[4]; // Store the quaternion data
-double gyr[3];  // Store the gyro data
-double acc[3];  // Store the accel data
-double quat_calib[4]; // Store the quaternion data
-double gyr_calib[3];  // Store the gyro data
-double acc_calib[3];  // Store the accel data
