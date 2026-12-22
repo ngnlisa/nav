@@ -1,2 +1,1 @@
-source;share/rmitbot_localization/environment/ament_prefix_path.sh
-source;share/rmitbot_localization/environment/path.sh
+/home/sok/nav/build/rmitbot_localization/ament_cmake_environment_hooks/local_setup.dsv

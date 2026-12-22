@@ -1,14 +1,1 @@
-scan_to_scan_filter_chain:
-  ros__parameters:
-    filter1:
-      name: right_pillar_filter
-      type: laser_filters/LaserScanAngularBoundsFilterInPlace
-      params:
-        lower_angle: -2.70
-        upper_angle: -2.20
-    filter2:
-      name: left_pillar_filter
-      type: laser_filters/LaserScanAngularBoundsFilterInPlace
-      params:
-        lower_angle: 2.20
-        upper_angle: 2.70
+/home/sok/nav/src/rmitbot_mapping/config/laser_filter.yaml

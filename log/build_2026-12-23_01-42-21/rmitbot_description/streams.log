@@ -1,0 +1,44 @@
+[0.013s] Invoking command in '/home/sok/nav/build/rmitbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_description
+[0.028s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.166s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.226s] -- Configuring done (0.2s)
+[0.229s] -- Generating done (0.0s)
+[0.231s] -- Build files have been written to: /home/sok/nav/build/rmitbot_description
+[0.233s] Invoked command in '/home/sok/nav/build/rmitbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_description
+[0.233s] Invoking command in '/home/sok/nav/build/rmitbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_description -- -j32 -l32
+[0.264s] Invoked command in '/home/sok/nav/build/rmitbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_description -- -j32 -l32
+[0.264s] Invoking command in '/home/sok/nav/build/rmitbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_description
+[0.268s] -- Install configuration: ""
+[0.268s] -- Execute custom install script
+[0.268s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/meshes/base_link.dae
+[0.274s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/meshes/front_left_wheel.dae
+[0.280s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/meshes/front_right_wheel.dae
+[0.285s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/meshes/imu_link.dae
+[0.291s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/meshes/laser_link.dae
+[0.296s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/meshes/rear_left_wheel.dae
+[0.302s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/meshes/rear_right_wheel.dae
+[0.307s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/urdf/rmitbot.urdf.xacro
+[0.312s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/urdf/rmitbot_gazebo.xacro
+[0.318s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/urdf/rmitbot_imu.xacro
+[0.323s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/urdf/rmitbot_laser.xacro
+[0.330s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/urdf/rmitbot_ros2_control.xacro
+[0.333s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/urdf/robotmodel.urdf.xacro
+[0.337s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/launch/display.launch.py
+[0.341s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/launch/gazebo.launch.py
+[0.347s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/rviz/display.rviz
+[0.353s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/ament_index/resource_index/package_run_dependencies/rmitbot_description
+[0.358s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/ament_index/resource_index/parent_prefix_path/rmitbot_description
+[0.364s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/environment/ament_prefix_path.sh
+[0.370s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/environment/ament_prefix_path.dsv
+[0.375s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/environment/path.sh
+[0.381s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/environment/path.dsv
+[0.387s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/local_setup.bash
+[0.392s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/local_setup.sh
+[0.397s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/local_setup.zsh
+[0.402s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/local_setup.dsv
+[0.406s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.dsv
+[0.412s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/ament_index/resource_index/packages/rmitbot_description
+[0.417s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/cmake/rmitbot_descriptionConfig.cmake
+[0.423s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/cmake/rmitbot_descriptionConfig-version.cmake
+[0.428s] -- Symlinking: /home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.xml
+[0.435s] Invoked command in '/home/sok/nav/build/rmitbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_description

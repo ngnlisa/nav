@@ -26,10 +26,10 @@ void SerialDataPrint() // Function to print the data to the Serial Monitor
     {
         Serial_time = micros();
         Serial.print('<');
-        Serial.print(w1); Serial.print("\t");
-        Serial.print(w2); Serial.print("\t");
-        Serial.print(w3); Serial.print("\t");
-        Serial.print(w4); Serial.print("\t");
+        Serial.print(-w1); Serial.print("\t");
+        Serial.print(-w2); Serial.print("\t");
+        Serial.print(-w3); Serial.print("\t");
+        Serial.print(-w4); Serial.print("\t");
         Serial.print(quat[0]); Serial.print("\t");
         Serial.print(quat[1]); Serial.print("\t");
         Serial.print(quat[2]); Serial.print("\t");
