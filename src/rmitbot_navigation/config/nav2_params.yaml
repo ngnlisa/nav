@@ -119,10 +119,10 @@ controller_server:
         scale: 5. #5.
         slowing_factor: 1.0
         lookahead_time: 1.0
-        xy_goal_tolerance: 0.1 #0.2
+        xy_goal_tolerance: 0.25 #0.2
       
       Twirling: 
-        scale: 1. # 1.0
+        scale: 0.0 # 1.0
 
 # ========================================================
 # part of controller_server and planner_server
@@ -145,13 +145,13 @@ local_costmap:
         enabled: true
         plugin: "nav2_costmap_2d::InflationLayer"
         cost_scaling_factor: 10.0
-        inflation_radius: 0.2
+        inflation_radius: 0.35
       obstacle_layer:
         enabled: true
         plugin: "nav2_costmap_2d::ObstacleLayer"
         observation_sources: scan
         scan:
-          topic: /scan
+          topic: /scan_filtered
           max_obstacle_height: 2.0
           clearing: True
           marking: True
