@@ -1,0 +1,45 @@
+[0.007s] Invoking command in '/home/sok/nav/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_mapping -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_mapping
+[0.045s] -- The C compiler identification is GNU 13.3.0
+[0.082s] -- The CXX compiler identification is GNU 13.3.0
+[0.092s] -- Detecting C compiler ABI info
+[0.149s] -- Detecting C compiler ABI info - done
+[0.157s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.157s] -- Detecting C compile features
+[0.157s] -- Detecting C compile features - done
+[0.163s] -- Detecting CXX compiler ABI info
+[0.223s] -- Detecting CXX compiler ABI info - done
+[0.228s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.228s] -- Detecting CXX compile features
+[0.228s] -- Detecting CXX compile features - done
+[0.230s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.325s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.381s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.472s] -- Configuring done (0.5s)
+[0.473s] -- Generating done (0.0s)
+[0.474s] -- Build files have been written to: /home/sok/nav/build/rmitbot_mapping
+[0.476s] Invoked command in '/home/sok/nav/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_mapping -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_mapping
+[0.477s] Invoking command in '/home/sok/nav/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_mapping -- -j32 -l32
+[0.502s] Invoked command in '/home/sok/nav/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_mapping -- -j32 -l32
+[0.503s] Invoking command in '/home/sok/nav/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_mapping
+[0.508s] -- Install configuration: ""
+[0.508s] -- Execute custom install script
+[0.509s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/launch/mapping.launch.py
+[0.513s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/launch/rplidar.launch.py
+[0.520s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/config/laser_filter.yaml
+[0.526s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/config/slam.yaml
+[0.533s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/ament_index/resource_index/package_run_dependencies/rmitbot_mapping
+[0.540s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/ament_index/resource_index/parent_prefix_path/rmitbot_mapping
+[0.545s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/environment/ament_prefix_path.sh
+[0.551s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/environment/ament_prefix_path.dsv
+[0.557s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/environment/path.sh
+[0.563s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/environment/path.dsv
+[0.570s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.bash
+[0.575s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.sh
+[0.579s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.zsh
+[0.584s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/local_setup.dsv
+[0.590s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.dsv
+[0.596s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/ament_index/resource_index/packages/rmitbot_mapping
+[0.601s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/cmake/rmitbot_mappingConfig.cmake
+[0.607s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/cmake/rmitbot_mappingConfig-version.cmake
+[0.611s] -- Symlinking: /home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.xml
+[0.623s] Invoked command in '/home/sok/nav/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_mapping

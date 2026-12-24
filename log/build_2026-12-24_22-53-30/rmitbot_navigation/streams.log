@@ -1,0 +1,46 @@
+[0.008s] Invoking command in '/home/sok/nav/build/rmitbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_navigation
+[0.046s] -- The C compiler identification is GNU 13.3.0
+[0.083s] -- The CXX compiler identification is GNU 13.3.0
+[0.094s] -- Detecting C compiler ABI info
+[0.151s] -- Detecting C compiler ABI info - done
+[0.159s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.159s] -- Detecting C compile features
+[0.159s] -- Detecting C compile features - done
+[0.165s] -- Detecting CXX compiler ABI info
+[0.233s] -- Detecting CXX compiler ABI info - done
+[0.241s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.242s] -- Detecting CXX compile features
+[0.242s] -- Detecting CXX compile features - done
+[0.245s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.351s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.408s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.512s] -- Configuring done (0.5s)
+[0.513s] -- Generating done (0.0s)
+[0.514s] -- Build files have been written to: /home/sok/nav/build/rmitbot_navigation
+[0.517s] Invoked command in '/home/sok/nav/build/rmitbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_navigation
+[0.517s] Invoking command in '/home/sok/nav/build/rmitbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_navigation -- -j32 -l32
+[0.544s] Invoked command in '/home/sok/nav/build/rmitbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_navigation -- -j32 -l32
+[0.545s] Invoking command in '/home/sok/nav/build/rmitbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_navigation
+[0.548s] -- Install configuration: ""
+[0.549s] -- Execute custom install script
+[0.549s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/launch/nav.launch.py
+[0.555s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/launch/twistmux.launch.py
+[0.560s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/config/nav2_params copy.yaml
+[0.563s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/config/nav2_params.yaml
+[0.568s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/config/twistmux.yaml
+[0.575s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/ament_index/resource_index/package_run_dependencies/rmitbot_navigation
+[0.580s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/ament_index/resource_index/parent_prefix_path/rmitbot_navigation
+[0.586s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/environment/ament_prefix_path.sh
+[0.593s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/environment/ament_prefix_path.dsv
+[0.599s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/environment/path.sh
+[0.603s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/environment/path.dsv
+[0.609s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/local_setup.bash
+[0.615s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/local_setup.sh
+[0.621s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/local_setup.zsh
+[0.627s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/local_setup.dsv
+[0.633s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.dsv
+[0.639s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/ament_index/resource_index/packages/rmitbot_navigation
+[0.646s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/cmake/rmitbot_navigationConfig.cmake
+[0.652s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/cmake/rmitbot_navigationConfig-version.cmake
+[0.659s] -- Symlinking: /home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.xml
+[0.667s] Invoked command in '/home/sok/nav/build/rmitbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_navigation

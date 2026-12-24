@@ -1,0 +1,504 @@
+[0.045s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.045s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x78e1be901cd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x78e1be901760>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x78e1be901760>>)
+[0.063s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.063s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.063s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.063s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.063s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.063s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.063s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/sok/nav'
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.075s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extension 'ignore'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extension 'ignore_ament_install'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extensions ['colcon_pkg']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extension 'colcon_pkg'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extensions ['colcon_meta']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extension 'colcon_meta'
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extensions ['ros']
+[0.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_bringup) by extension 'ros'
+[0.077s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmitbot_bringup' with type 'ros.ament_cmake' and name 'rmitbot_bringup'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extension 'ignore'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extension 'ignore_ament_install'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extensions ['colcon_pkg']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extension 'colcon_pkg'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extensions ['colcon_meta']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extension 'colcon_meta'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extensions ['ros']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_controller) by extension 'ros'
+[0.077s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmitbot_controller' with type 'ros.ament_cmake' and name 'rmitbot_controller'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extension 'ignore'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extension 'ignore_ament_install'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extensions ['colcon_pkg']
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extension 'colcon_pkg'
+[0.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extensions ['colcon_meta']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extension 'colcon_meta'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extensions ['ros']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_description) by extension 'ros'
+[0.078s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmitbot_description' with type 'ros.ament_cmake' and name 'rmitbot_description'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extensions ['ignore', 'ignore_ament_install']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extension 'ignore'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extension 'ignore_ament_install'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extensions ['colcon_pkg']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extension 'colcon_pkg'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extensions ['colcon_meta']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extension 'colcon_meta'
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extensions ['ros']
+[0.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_firmware) by extension 'ros'
+[0.079s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmitbot_firmware' with type 'ros.ament_cmake' and name 'rmitbot_firmware'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_localization) by extension 'ros'
+[0.079s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmitbot_localization' with type 'ros.ament_cmake' and name 'rmitbot_localization'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_mapping) by extension 'ros'
+[0.079s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmitbot_mapping' with type 'ros.ament_cmake' and name 'rmitbot_mapping'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extension 'ignore'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extension 'ignore_ament_install'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extensions ['colcon_pkg']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extension 'colcon_pkg'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extensions ['colcon_meta']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extension 'colcon_meta'
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extensions ['ros']
+[0.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/rmitbot_navigation) by extension 'ros'
+[0.080s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rmitbot_navigation' with type 'ros.ament_cmake' and name 'rmitbot_navigation'
+[0.080s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.080s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.080s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.080s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.080s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'cmake_args' from command line to 'None'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'cmake_target' from command line to 'None'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.088s] DEBUG:colcon.colcon_core.verb:Building package 'rmitbot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sok/nav/build/rmitbot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sok/nav/install/rmitbot_bringup', 'merge_install': False, 'path': '/home/sok/nav/src/rmitbot_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'cmake_args' from command line to 'None'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'cmake_target' from command line to 'None'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.088s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.088s] DEBUG:colcon.colcon_core.verb:Building package 'rmitbot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sok/nav/build/rmitbot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sok/nav/install/rmitbot_controller', 'merge_install': False, 'path': '/home/sok/nav/src/rmitbot_controller', 'symlink_install': True, 'test_result_base': None}
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'cmake_target' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.089s] DEBUG:colcon.colcon_core.verb:Building package 'rmitbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sok/nav/build/rmitbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sok/nav/install/rmitbot_description', 'merge_install': False, 'path': '/home/sok/nav/src/rmitbot_description', 'symlink_install': True, 'test_result_base': None}
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'cmake_target' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'cmake_clean_cache' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'cmake_clean_first' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'cmake_force_configure' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'ament_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'catkin_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_firmware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.089s] DEBUG:colcon.colcon_core.verb:Building package 'rmitbot_firmware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sok/nav/build/rmitbot_firmware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sok/nav/install/rmitbot_firmware', 'merge_install': False, 'path': '/home/sok/nav/src/rmitbot_firmware', 'symlink_install': True, 'test_result_base': None}
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'cmake_target' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'cmake_clean_cache' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'cmake_clean_first' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'cmake_force_configure' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'ament_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'catkin_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_localization' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.089s] DEBUG:colcon.colcon_core.verb:Building package 'rmitbot_localization' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sok/nav/build/rmitbot_localization', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sok/nav/install/rmitbot_localization', 'merge_install': False, 'path': '/home/sok/nav/src/rmitbot_localization', 'symlink_install': True, 'test_result_base': None}
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'cmake_target' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'cmake_clean_cache' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'cmake_clean_first' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'cmake_force_configure' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'ament_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'catkin_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_mapping' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.089s] DEBUG:colcon.colcon_core.verb:Building package 'rmitbot_mapping' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sok/nav/build/rmitbot_mapping', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sok/nav/install/rmitbot_mapping', 'merge_install': False, 'path': '/home/sok/nav/src/rmitbot_mapping', 'symlink_install': True, 'test_result_base': None}
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'cmake_target' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.089s] Level 5:colcon.colcon_core.verb:set package 'rmitbot_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.089s] DEBUG:colcon.colcon_core.verb:Building package 'rmitbot_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sok/nav/build/rmitbot_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sok/nav/install/rmitbot_navigation', 'merge_install': False, 'path': '/home/sok/nav/src/rmitbot_navigation', 'symlink_install': True, 'test_result_base': None}
+[0.089s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.090s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.090s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sok/nav/src/rmitbot_bringup' with build type 'ament_cmake'
+[0.090s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sok/nav/src/rmitbot_bringup'
+[0.091s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.091s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sok/nav/install/rmitbot_navigation' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sok/nav/install/rmitbot_mapping' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sok/nav/install/rmitbot_localization' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sok/nav/install/rmitbot_firmware' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sok/nav/install/rmitbot_description' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sok/nav/install/rmitbot_controller' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sok/nav/install/rmitbot_bringup' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/sok/nav/install/rmitbot_navigation' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/sok/nav/install/rmitbot_mapping' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/sok/nav/install/rmitbot_localization' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/sok/nav/install/rmitbot_firmware' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/sok/nav/install/rmitbot_description' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/sok/nav/install/rmitbot_controller' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.091s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/sok/nav/install/rmitbot_bringup' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.093s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sok/nav/src/rmitbot_controller' with build type 'ament_cmake'
+[0.093s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sok/nav/src/rmitbot_controller'
+[0.093s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.095s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sok/nav/src/rmitbot_description' with build type 'ament_cmake'
+[0.095s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sok/nav/src/rmitbot_description'
+[0.095s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.097s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sok/nav/src/rmitbot_firmware' with build type 'ament_cmake'
+[0.097s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sok/nav/src/rmitbot_firmware'
+[0.097s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.098s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sok/nav/src/rmitbot_localization' with build type 'ament_cmake'
+[0.098s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sok/nav/src/rmitbot_localization'
+[0.098s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.100s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sok/nav/src/rmitbot_mapping' with build type 'ament_cmake'
+[0.100s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sok/nav/src/rmitbot_mapping'
+[0.100s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.101s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sok/nav/src/rmitbot_navigation' with build type 'ament_cmake'
+[0.101s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sok/nav/src/rmitbot_navigation'
+[0.101s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.104s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_bringup
+[0.105s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_controller
+[0.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_description
+[0.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_firmware -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_firmware
+[0.107s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_localization -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_localization
+[0.107s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_mapping -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_mapping
+[0.109s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_navigation
+[0.552s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_description
+[0.553s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_description -- -j32 -l32
+[0.555s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_controller
+[0.556s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_controller -- -j32 -l32
+[0.574s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_bringup
+[0.575s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_bringup -- -j32 -l32
+[0.576s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_mapping -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_mapping
+[0.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_mapping -- -j32 -l32
+[0.582s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_controller -- -j32 -l32
+[0.588s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_controller
+[0.588s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_description -- -j32 -l32
+[0.589s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_description
+[0.601s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_bringup -- -j32 -l32
+[0.602s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_bringup
+[0.602s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_mapping -- -j32 -l32
+[0.603s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_mapping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_mapping
+[0.618s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_navigation
+[0.618s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_navigation -- -j32 -l32
+[0.646s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_navigation -- -j32 -l32
+[0.646s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_navigation
+[0.704s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_controller)
+[0.704s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_controller
+[0.706s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller' for CMake module files
+[0.707s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller' for CMake config files
+[0.707s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_controller', 'cmake_prefix_path')
+[0.707s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/hook/cmake_prefix_path.dsv'
+[0.707s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/hook/cmake_prefix_path.sh'
+[0.708s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller/bin'
+[0.708s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller/lib/pkgconfig/rmitbot_controller.pc'
+[0.710s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller/lib/python3.12/site-packages'
+[0.710s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller/bin'
+[0.710s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.dsv'
+[0.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.sh'
+[0.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.bash'
+[0.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.zsh'
+[0.712s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_controller/share/colcon-core/packages/rmitbot_controller)
+[0.712s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_controller)
+[0.712s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller' for CMake module files
+[0.713s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller' for CMake config files
+[0.713s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_controller', 'cmake_prefix_path')
+[0.713s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/hook/cmake_prefix_path.dsv'
+[0.713s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/hook/cmake_prefix_path.sh'
+[0.714s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller/bin'
+[0.714s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller/lib/pkgconfig/rmitbot_controller.pc'
+[0.714s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller/lib/python3.12/site-packages'
+[0.714s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_controller/bin'
+[0.714s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.dsv'
+[0.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.sh'
+[0.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.bash'
+[0.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_controller/share/rmitbot_controller/package.zsh'
+[0.716s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_controller/share/colcon-core/packages/rmitbot_controller)
+[0.717s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_bringup)
+[0.717s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup' for CMake module files
+[0.717s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_bringup
+[0.717s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup' for CMake config files
+[0.718s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_bringup', 'cmake_prefix_path')
+[0.718s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/hook/cmake_prefix_path.dsv'
+[0.718s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/hook/cmake_prefix_path.sh'
+[0.718s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup/bin'
+[0.718s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup/lib/pkgconfig/rmitbot_bringup.pc'
+[0.719s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup/lib/python3.12/site-packages'
+[0.719s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup/bin'
+[0.719s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/package.dsv'
+[0.719s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/package.sh'
+[0.720s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/package.bash'
+[0.720s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/package.zsh'
+[0.720s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_bringup/share/colcon-core/packages/rmitbot_bringup)
+[0.721s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_bringup)
+[0.721s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup' for CMake module files
+[0.721s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup' for CMake config files
+[0.721s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_bringup', 'cmake_prefix_path')
+[0.721s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/hook/cmake_prefix_path.dsv'
+[0.722s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/hook/cmake_prefix_path.sh'
+[0.722s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup/bin'
+[0.722s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup/lib/pkgconfig/rmitbot_bringup.pc'
+[0.722s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup/lib/python3.12/site-packages'
+[0.722s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_bringup/bin'
+[0.722s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/package.dsv'
+[0.722s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/package.sh'
+[0.723s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/package.bash'
+[0.723s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_bringup/share/rmitbot_bringup/package.zsh'
+[0.723s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_bringup/share/colcon-core/packages/rmitbot_bringup)
+[0.723s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_mapping)
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping' for CMake module files
+[0.723s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_mapping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_mapping
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping' for CMake config files
+[0.724s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_mapping', 'cmake_prefix_path')
+[0.724s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/hook/cmake_prefix_path.dsv'
+[0.724s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/hook/cmake_prefix_path.sh'
+[0.724s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping/bin'
+[0.724s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping/lib/pkgconfig/rmitbot_mapping.pc'
+[0.724s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping/lib/python3.12/site-packages'
+[0.724s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping/bin'
+[0.724s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.dsv'
+[0.725s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.sh'
+[0.725s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.bash'
+[0.725s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.zsh'
+[0.725s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_mapping/share/colcon-core/packages/rmitbot_mapping)
+[0.725s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_mapping)
+[0.725s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping' for CMake module files
+[0.726s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping' for CMake config files
+[0.726s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_mapping', 'cmake_prefix_path')
+[0.726s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/hook/cmake_prefix_path.dsv'
+[0.726s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/hook/cmake_prefix_path.sh'
+[0.726s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping/bin'
+[0.726s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping/lib/pkgconfig/rmitbot_mapping.pc'
+[0.726s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping/lib/python3.12/site-packages'
+[0.726s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_mapping/bin'
+[0.727s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.dsv'
+[0.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.sh'
+[0.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.bash'
+[0.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_mapping/share/rmitbot_mapping/package.zsh'
+[0.727s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_mapping/share/colcon-core/packages/rmitbot_mapping)
+[0.728s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_localization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_localization -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_localization
+[0.728s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_localization -- -j32 -l32
+[0.754s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_localization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_localization -- -j32 -l32
+[0.755s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_localization
+[0.768s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_navigation)
+[0.769s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation' for CMake module files
+[0.769s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_navigation
+[0.769s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation' for CMake config files
+[0.769s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_navigation', 'cmake_prefix_path')
+[0.770s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/hook/cmake_prefix_path.dsv'
+[0.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/hook/cmake_prefix_path.sh'
+[0.770s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation/bin'
+[0.770s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation/lib/pkgconfig/rmitbot_navigation.pc'
+[0.770s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation/lib/python3.12/site-packages'
+[0.771s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation/bin'
+[0.771s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.dsv'
+[0.771s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.sh'
+[0.771s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.bash'
+[0.771s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.zsh'
+[0.771s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_navigation/share/colcon-core/packages/rmitbot_navigation)
+[0.772s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_navigation)
+[0.772s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation' for CMake module files
+[0.772s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation' for CMake config files
+[0.772s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_navigation', 'cmake_prefix_path')
+[0.772s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/hook/cmake_prefix_path.dsv'
+[0.772s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/hook/cmake_prefix_path.sh'
+[0.772s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation/bin'
+[0.773s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation/lib/pkgconfig/rmitbot_navigation.pc'
+[0.773s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation/lib/python3.12/site-packages'
+[0.773s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_navigation/bin'
+[0.773s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.dsv'
+[0.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.sh'
+[0.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.bash'
+[0.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_navigation/share/rmitbot_navigation/package.zsh'
+[0.774s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_navigation/share/colcon-core/packages/rmitbot_navigation)
+[0.788s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_description)
+[0.788s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description' for CMake module files
+[0.789s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_description
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description' for CMake config files
+[0.789s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_description', 'cmake_prefix_path')
+[0.789s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/hook/cmake_prefix_path.dsv'
+[0.789s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/hook/cmake_prefix_path.sh'
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description/bin'
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description/lib/pkgconfig/rmitbot_description.pc'
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description/lib/python3.12/site-packages'
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description/bin'
+[0.790s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.dsv'
+[0.790s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.sh'
+[0.790s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.bash'
+[0.790s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.zsh'
+[0.791s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_description/share/colcon-core/packages/rmitbot_description)
+[0.791s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_description)
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description' for CMake module files
+[0.791s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description' for CMake config files
+[0.791s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_description', 'cmake_prefix_path')
+[0.791s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/hook/cmake_prefix_path.dsv'
+[0.792s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/hook/cmake_prefix_path.sh'
+[0.792s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description/bin'
+[0.792s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description/lib/pkgconfig/rmitbot_description.pc'
+[0.792s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description/lib/python3.12/site-packages'
+[0.792s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_description/bin'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.dsv'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.sh'
+[0.792s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.bash'
+[0.793s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_description/share/rmitbot_description/package.zsh'
+[0.793s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_description/share/colcon-core/packages/rmitbot_description)
+[0.859s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_localization)
+[0.859s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization' for CMake module files
+[0.860s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_localization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_localization
+[0.860s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization' for CMake config files
+[0.860s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_localization', 'cmake_prefix_path')
+[0.860s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/hook/cmake_prefix_path.dsv'
+[0.860s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/hook/cmake_prefix_path.sh'
+[0.860s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization/bin'
+[0.860s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization/lib/pkgconfig/rmitbot_localization.pc'
+[0.860s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization/lib/python3.12/site-packages'
+[0.861s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization/bin'
+[0.861s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/package.dsv'
+[0.861s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/package.sh'
+[0.861s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/package.bash'
+[0.861s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/package.zsh'
+[0.861s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_localization/share/colcon-core/packages/rmitbot_localization)
+[0.861s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_localization)
+[0.862s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization' for CMake module files
+[0.862s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization' for CMake config files
+[0.862s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_localization', 'cmake_prefix_path')
+[0.862s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/hook/cmake_prefix_path.dsv'
+[0.862s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/hook/cmake_prefix_path.sh'
+[0.862s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization/bin'
+[0.862s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization/lib/pkgconfig/rmitbot_localization.pc'
+[0.862s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization/lib/python3.12/site-packages'
+[0.863s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_localization/bin'
+[0.863s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/package.dsv'
+[0.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/package.sh'
+[0.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/package.bash'
+[0.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_localization/share/rmitbot_localization/package.zsh'
+[0.863s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_localization/share/colcon-core/packages/rmitbot_localization)
+[1.092s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sok/nav/src/rmitbot_firmware -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sok/nav/install/rmitbot_firmware
+[1.093s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_firmware -- -j32 -l32
+[3.169s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sok/nav/build/rmitbot_firmware -- -j32 -l32
+[3.169s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sok/nav/build/rmitbot_firmware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_firmware
+[3.359s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_firmware)
+[3.359s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware' for CMake module files
+[3.359s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sok/nav/build/rmitbot_firmware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sok/nav/build/rmitbot_firmware
+[3.360s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware' for CMake config files
+[3.360s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_firmware', 'cmake_prefix_path')
+[3.360s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/hook/cmake_prefix_path.dsv'
+[3.360s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/hook/cmake_prefix_path.sh'
+[3.361s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/lib'
+[3.361s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_firmware', 'ld_library_path_lib')
+[3.361s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/hook/ld_library_path_lib.dsv'
+[3.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/hook/ld_library_path_lib.sh'
+[3.361s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/bin'
+[3.361s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/lib/pkgconfig/rmitbot_firmware.pc'
+[3.361s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/lib/python3.12/site-packages'
+[3.362s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/bin'
+[3.362s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.dsv'
+[3.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.sh'
+[3.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.bash'
+[3.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.zsh'
+[3.362s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_firmware/share/colcon-core/packages/rmitbot_firmware)
+[3.363s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rmitbot_firmware)
+[3.363s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware' for CMake module files
+[3.363s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware' for CMake config files
+[3.363s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_firmware', 'cmake_prefix_path')
+[3.363s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/hook/cmake_prefix_path.dsv'
+[3.364s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/hook/cmake_prefix_path.sh'
+[3.364s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/lib'
+[3.364s] Level 1:colcon.colcon_core.shell:create_environment_hook('rmitbot_firmware', 'ld_library_path_lib')
+[3.364s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/hook/ld_library_path_lib.dsv'
+[3.364s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/hook/ld_library_path_lib.sh'
+[3.365s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/bin'
+[3.365s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/lib/pkgconfig/rmitbot_firmware.pc'
+[3.365s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/lib/python3.12/site-packages'
+[3.365s] Level 1:colcon.colcon_core.environment:checking '/home/sok/nav/install/rmitbot_firmware/bin'
+[3.365s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.dsv'
+[3.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.sh'
+[3.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.bash'
+[3.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/sok/nav/install/rmitbot_firmware/share/rmitbot_firmware/package.zsh'
+[3.367s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sok/nav/install/rmitbot_firmware/share/colcon-core/packages/rmitbot_firmware)
+[3.367s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.367s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.367s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.367s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.381s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.381s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.381s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.402s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.402s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sok/nav/install/local_setup.sh'
+[3.402s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sok/nav/install/_local_setup_util_sh.py'
+[3.403s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sok/nav/install/setup.sh'
+[3.404s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sok/nav/install/local_setup.bash'
+[3.404s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sok/nav/install/setup.bash'
+[3.405s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sok/nav/install/local_setup.zsh'
+[3.405s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sok/nav/install/setup.zsh'

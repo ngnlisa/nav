@@ -64,7 +64,7 @@ controller_server:
     FollowPath:
       plugin: "dwb_core::DWBLocalPlanner"
       debug_trajectory_details: True
-      min_vel_x: -0.2 # -0.7
+      min_vel_x: -0.4 # -0.7
       min_vel_y: -0.4 # -0.7
       max_vel_x: 0.4 # 0.7
       max_vel_y: 0.4 # 0.7
@@ -93,36 +93,36 @@ controller_server:
       critics: ["BaseObstacle", "GoalAlign", "GoalDist", "Oscillation", "PathAlign", "PathDist", "PreferForward", "RotateToGoal", "Twirling"]
 
       BaseObstacle:
-        scale: 0.025
+        scale: 0.
       
       GoalAlign:
-        scale: 0.5 #0. 
-        forward_point_distance: 0.325
+        scale: 0. #0. 
+        forward_point_distance: .5
 
       PathAlign: 
-        scale: 0.5
-        forward_point_distance: 0.325
+        scale: 0.
+        forward_point_distance: .5
 
       PreferForward:
-        scale: 0.5
+        scale: 0.
       
       GoalDist:
-        scale: 3.0
+        scale: 1.
       
       Oscillation:
         scale: 1.
       
       PathDist:
-        scale: 4.0 #0.5
+        scale: 2. #0.5
       
       RotateToGoal:
         scale: 5. #5.
         slowing_factor: 1.0
         lookahead_time: 1.0
-        xy_goal_tolerance: 0.25 #0.2
+        xy_goal_tolerance: 0.1 #0.2
       
       Twirling: 
-        scale: 0.0 # 1.0
+        scale: 1. # 1.0
 
 # ========================================================
 # part of controller_server and planner_server
